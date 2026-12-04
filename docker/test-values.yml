@@ -8,7 +8,7 @@ resources:
     cpu: 500m
     memory: 768Mi
   requests:
-    cpu: 15m
+    cpu: 25m
     memory: 192Mi
 gateway:
   enabled: true
