@@ -9,7 +9,7 @@ resources:
     memory: 768Mi
   requests:
     cpu: 15m
-    memory: 128Mi
+    memory: 192Mi
 gateway:
   enabled: true
   hostnames:
